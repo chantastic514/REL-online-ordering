@@ -115,3 +115,5 @@ header .btn{white-space:nowrap}
 .calc label output{white-space:nowrap;font-weight:bold}
 .calc input[type=range]{grid-column:1/-1}
 @media(max-width:480px){.calc label:has(output){display:block}}
+
+@media (min-width:951px){#difference .duo > .walk{order:-1}}
