@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+:root{--p:#652d90;--o:#f05a28;--line:#e7dfe9}
+body{margin:0;color:#241c29;font:17px/1.55 "Sofia Pro Soft","Nunito Sans","Trebuchet MS",system-ui,sans-serif}
+.wrap{width:min(1160px,90%);margin:auto}
+.bar,nav{display:flex;align-items:center;gap:clamp(12px,2vw,32px);font-weight:bold;font-size:15px}
+.bar{min-height:76px}.bar img{width:clamp(155px,16vw,220px);margin-right:auto}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+.lang,.btn{padding:11px 16px;border-radius:9px;border:1px solid var(--line);font-weight:bold;display:inline-block}
+.btn{background:var(--p);color:white;border:none;padding:13px 22px}
+section{padding:clamp(54px,6vw,94px) 0}
+.hero{background:linear-gradient(90deg,#160e20ee,#1c1025ae 34%,transparent 65%),url(../images/hero-restaurateur.jpg) center 32%/cover;color:white;min-height:clamp(540px,47vw,740px);display:grid}
+.hero p{max-width:min(460px,46vw);font-size:1.18em;margin:0 0 28px}
+.hero .btn{background:var(--o);color:#210f27}
+small{display:block;text-transform:uppercase;letter-spacing:.105em;color:var(--p);font-size:13px;font-weight:800}
+.hero small,.purple small,em,.purple strong,.results div:last-child strong{color:#ffb190;font-style:normal}
+h1,h2,h3{line-height:1.1;letter-spacing:-.04em;text-wrap:balance;margin:14px 0 22px}
+h1{font-size:clamp(38px,5vw,74px);line-height:1.02;letter-spacing:-.055em;margin:24px 0}
+h2{font-size:clamp(32px,3.6vw,52px);max-width:850px}h3{font-size:25px;margin-bottom:12px}
+.grid,.duo{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
+.duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:6%;align-items:center;margin:0}
+article,.ticket,.results,#rel-form{border:1px solid var(--line);border-radius:20px;padding:clamp(22px,2.5vw,38px);background:white}
+article small{color:#b13d15}article h3{color:var(--p)}
+.cream,#rel-form{background:#faf8f5}
+.visual{background:radial-gradient(circle at top right,#ffac82 0 22%,transparent 22.2%),radial-gradient(circle at bottom left,#42195f 0 31%,transparent 31.2%),var(--p);padding:12% 10%;border-radius:24px}
+.ticket{transform:rotate(-3deg);box-shadow:0 20px 40px #210a3244}.ticket strong,output{float:right}.ticket p{border-top:1px dashed #ccbcd5;padding-top:12px}.ticket b,output{color:var(--p)}
+li{margin:10px 0}li::marker{color:var(--o)}
+.calc{margin-top:36px}label{display:block;font-weight:bold;margin:16px 0}
+input{width:100%;display:block;accent-color:var(--p);margin:8px 0;cursor:pointer;min-height:25px}
+input[type=number]{font:inherit;padding:10px;border:1px solid #9985a8;border-radius:8px;cursor:text}
+.results,.purple{background:var(--p);color:white}
+.results div{padding:14px 0;display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff42}
+.results strong{white-space:nowrap}.results div:last-child,.purple strong{display:block;border:0}
+.results div:last-child strong,.purple strong{display:block;font-size:clamp(30px,3.4vw,48px);letter-spacing:-.035em;white-space:normal;overflow-wrap:anywhere}
+.note{font-size:15px;color:#615467;margin-bottom:36px}
+table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed}th,td{padding:16px;border-bottom:1px solid var(--line)}tr:first-child{background:var(--p);color:white}td:last-child{background:#f7f1fb}
+.photo{width:100%;height:clamp(400px,39vw,540px);object-fit:cover;object-position:center 30%;border-radius:20px}
+#contact{text-align:center}#contact h2,#rel-form{margin:auto}#rel-form{max-width:670px;border:2px dashed #b6a4c2;margin-top:32px}footer{justify-content:center;border-top:1px solid var(--line)}
+@media(max-width:950px){nav{display:none}.grid{gap:12px}.results div{display:block}.results strong{display:block}.duo{gap:24px}article{padding:18px}}
+@media(max-width:760px){.grid,.duo{grid-template-columns:1fr}.hero{background:linear-gradient(transparent 0,#20102922 34vw,#201029 65vw),url(../images/hero-restaurateur.jpg) center top/100% auto no-repeat #201029;padding:53vw 0 46px;min-height:0}.hero p{max-width:100%;font-size:17px}h1{font-size:clamp(31px,9.6vw,56px)}.bar{min-height:65px;gap:8px}.bar img{width:42%;max-width:190px}.bar a{padding:9px 11px;font-size:14px}body{font-size:16px}.visual{order:2}.ticket{padding:16px}th,td{font-size:14px;padding:10px 5px;overflow-wrap:anywhere;hyphens:auto}th:first-child{width:27%}.photo{height:360px}.purple .grid{gap:22px}footer.bar{flex-wrap:wrap}output{float:none;display:block}}
