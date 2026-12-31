@@ -13,8 +13,8 @@ Ouvrez index.html pour tester en français, puis EN pour changer de langue. Remp
 Extract the ZIP and upload index.html, README.md, fr, en and assets together at the root of main. In GitHub Pages select main and / (root). No build is required. French opens by default. Use EN to switch languages. Replace #rel-form in both pages before collecting leads. Confirm product features and one-week launch conditions before publishing.
 
 ## Simulation (CAD)
-Ventes directes = commandes × panier moyen × part transférée. Économies mensuelles = ventes directes × commission − coûts mensuels saisis. Résultat annuel = résultat mensuel × 12. Les 200 $ initiaux sont fictifs.
-Direct sales = orders × average order value × transferred share. Annual savings = 12 × (direct sales × commission rate − monthly costs). The initial $200 is an example, not REL pricing.
+Ventes directes = commandes sur votre site × facture moyenne par commande. Économies mensuelles = ventes directes × commission − coûts mensuels saisis. Résultat annuel = résultat mensuel × 12. Les 200 $ initiaux sont fictifs.
+Direct sales = website orders × average bill per order. Annual savings = 12 × (direct sales × commission rate − monthly costs). The initial $200 is an example, not REL pricing.
 
 ## Sources
 - Photos originales / original photos: https://github.com/chantastic514/REL-online-ordering/tree/53620a2991262f264f79730f6ffc65c1d8f1659c/assets

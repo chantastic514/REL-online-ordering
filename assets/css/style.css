@@ -91,3 +91,27 @@ header .btn{white-space:nowrap}
 @media(max-width:1080px){.rel-menu{display:none}header .bar img{margin-right:auto}}
 @media(max-width:850px){.stakes .wrap{grid-template-columns:1fr;gap:30px}.stakes figure{max-width:580px}.ring{max-width:210px}.stakes h2{font-size:clamp(26px,6vw,42px)}}
 @media(max-width:560px){header .bar{gap:6px;min-height:64px}header .bar img{width:36%;min-width:0;flex-shrink:1}header .bar a{padding:10px 8px;font-size:13px}header .btn svg{display:none}.stakes figure{padding:18px;gap:14px}.stakes figcaption{font-size:13px}.stakes figcaption strong{font-size:21px}.stakes figcaption div{padding-left:15px}.stakes figcaption div::before{width:9px;height:9px;top:9px}.stakes figcaption div+div{margin-top:14px}.ring{width:43%}}
+
+.more{color:var(--p);font-weight:bold;text-decoration:underline;text-underline-offset:5px}
+.walk{padding:clamp(16px,3vw,38px);background:#4b206d;border-radius:24px}
+.walk small{color:#ffd1bb;text-align:center;font-size:12px}
+.walk button{font:inherit;font-weight:bold;cursor:pointer}
+.steps{display:flex;justify-content:space-between;gap:4px;margin:20px 0}
+.steps button{color:white;background:transparent;border:0;border-radius:9px;padding:10px 8px;font-size:15px}
+.steps [aria-pressed=true]{background:white;color:#522177}
+.screen{border-radius:16px;background:white;padding:clamp(16px,2vw,28px)}
+.screen h3{margin:0 0 8px;color:var(--p)}
+.screen b{display:block;margin-bottom:16px}
+.screen .item{display:flex;gap:10px;justify-content:space-between;border-top:1px dashed #d8cde2;padding:12px 0}
+.item strong{text-align:right}
+.screen button{width:100%;margin-top:16px}
+.walk button:focus-visible{outline:3px solid #ff9560;outline-offset:2px}
+#sim .results h3{margin-top:0}
+#sim .results div:nth-child(3),#sim .results div:nth-child(4){background:#ffffff12;padding-inline:10px}
+@media(max-width:950px){#difference .duo{grid-template-columns:1fr}.walk{width:min(100%,560px);margin:auto}}
+@media(max-width:480px){.steps button{padding:9px 3px;font-size:13px}.walk{padding:12px}.walk small{font-size:10px}}
+
+.calc label:has(output){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:start}
+.calc label output{white-space:nowrap;font-weight:bold}
+.calc input[type=range]{grid-column:1/-1}
+@media(max-width:480px){.calc label:has(output){display:block}}
