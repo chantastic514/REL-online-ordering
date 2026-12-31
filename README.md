@@ -1,3 +1,7 @@
+Metek — Le menu REL est une référence visuelle sur ordinateur. Utiliser la navigation globale en production. Sur mobile, seuls le logo, la langue et le bouton de contact sont affichés. Le graphique de 40 $ est un exemple fixe.
+
+Metek — The desktop menu is a visual reference. Use the shared navigation in production. Mobile shows the logo, language switch and contact button. The $40 chart is a fixed example.
+
 # REL-online-ordering
 
 ## Mise en ligne
