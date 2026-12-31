@@ -1,3 +1,9 @@
+# Metek — Intégration de la micropage
+
+L’en-tête illustre la navigation globale de RestoEnLigne. En production, remplacez tout le bloc <header> par celui du site pour éviter un doublon. Les rubriques, le chevron et le menu mobile sont purement visuels. Le sélecteur FR/EN et le bouton Démo sont actifs dans cette maquette.
+
+The header illustrates the shared RestoEnLigne navigation. Replace the entire <header> with the site header in production. Menu items, the chevron and the mobile menu icon are visual references only. The language switch and Demo button work in this preview.
+
 # REL-online-ordering
 
 ## Mise en ligne

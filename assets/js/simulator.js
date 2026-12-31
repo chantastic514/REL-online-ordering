@@ -11,6 +11,8 @@ function calculate(){
   const fees=sales*rate/100;
   const valid=fields[4].validity.valid && Number.isFinite(cost);
   document.querySelector('#error').hidden=valid;
+  document.querySelector('#fee0').textContent=money.format(fees);
+  document.querySelector('#fee1').textContent=valid?money.format(cost):'—';
   const net=fees-cost;
   [sales,fees,cost,net,net*12].forEach((value,i)=>{
     results[i].textContent=valid||i<2?money.format(value):'—';
